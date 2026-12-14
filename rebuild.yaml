@@ -1,0 +1,63 @@
+schemaVersion: loj-rebuild/v1alpha1
+record:
+  id: 19981021-law-141
+legacy:
+  repository: https://github.com/law-of-japan/19981021-law-141
+  frozenAt: 66cc40877d4a4e96250b1a6487aba536ed835380
+sourceChecks:
+- source: src-kanpo-19981021
+  glyphPreservation: preserved
+  evidence:
+  - source: src-kanpo-19981021
+    locator: 12頁
+  note: 2026-12-05に図書館で印刷・スキャンした頁（祝日法リポジトリで保存したもの）を閲覧。12頁の法律欄に、公布文から附則・副署まで本法の全文がある。網点の印刷で、項番号の幅と「祝」の字体は確定できない（字体注記）。御署名原本とは照合していない。
+mappings:
+- commit: 1a5cc57424f60c328966ac177d945e1847564fbf
+  revisions: []
+  verification:
+    state: confirmed
+    reason: リポジトリ作成時のcommitで、README.mdだけを含み本文を含まない
+- commit: 66cc40877d4a4e96250b1a6487aba536ed835380
+  revisions:
+  - gn4xvj4w
+  verification:
+    state: unverified
+    reason: 旧masterの先端（凍結点）。制定時の本文を記入したcommit。原典と旧本文の全文・全字体の完全照合は未了
+pending: []
+differences:
+- revision: gn4xvj4w
+  class: structure
+  node: 19981021-law-141/main
+  note: 旧本文は本則の前に題名「国民の祝日に関する法律の一部を改正する法律」の見出しを置いている。題名は版パッケージのlaw.yamlに書き、本文に見出しとして置かない
+  legacy:
+    commit: 66cc40877d4a4e96250b1a6487aba536ed835380
+    path: article.md
+  evidence:
+  - source: src-kanpo-19981021
+    locator: 12頁 題名
+  verification:
+    state: confirmed
+- revision: gn4xvj4w
+  class: structure
+  node: 19981021-law-141/main/paragraph/1
+  note: 旧本文は被改正法の名称に祝日法のリポジトリへのリンクを付けている。原典にないリンクは版に入れない
+  legacy:
+    commit: 66cc40877d4a4e96250b1a6487aba536ed835380
+    path: article.md
+  evidence:
+  - source: src-kanpo-19981021
+    locator: 12頁
+  verification:
+    state: confirmed
+- revision: gn4xvj4w
+  class: structure
+  node: 19981021-law-141/supplement/original
+  note: 旧本文は附則の前に題名の見出しを置き、附則の見出しを「附　則（平成一〇年一〇月二一日法律第百四十一号）」として法令番号を加えている。原典の見出しは「附　則」だけ
+  legacy:
+    commit: 66cc40877d4a4e96250b1a6487aba536ed835380
+    path: supplementary_provision.md
+  evidence:
+  - source: src-kanpo-19981021
+    locator: 12頁 附則
+  verification:
+    state: confirmed
