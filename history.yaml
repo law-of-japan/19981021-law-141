@@ -1,0 +1,40 @@
+schemaVersion: loj-history/v1alpha1
+record:
+  id: 19981021-law-141
+  label: 平成十年法律第百四十一号
+sources:
+- id: src-kanpo-19981021
+  kind: promulgation
+  title: 官報 号外第216号 平成10年10月21日 12頁（官報情報検索サービスの印刷のスキャン。枚方市立中央図書館で2026年12月5日に印刷）
+  glyphPreservation: preserved
+  fixed: docs/sources/kanpo-19981021-12.jpg SHA-256 98d17f4d45472c79a037abb2a039612fc18901b574a73e98d0d6730306a0ad3d
+relations: []
+revisions:
+- id: gn4xvj4w
+  label: 制定
+  origin: enactment
+  effective:
+    state: date
+    value: '2000-01-01'
+    raw: 平成十二年一月一日
+    precision: day
+    evidence:
+    - source: src-kanpo-19981021
+      locator: 12頁 附則
+    verification:
+      state: confirmed
+  applicability:
+    state: unsurveyed
+  text:
+    status: complete
+    sources:
+    - source: src-kanpo-19981021
+      locator: 12頁 法律第百四十一号（題名から附則まで）
+    glyphCheck: unverified
+    glyphNotes: versions/gn4xvj4w/glyphs.yaml
+    correctionsSurveyed:
+      state: unsurveyed
+      reason: 官報情報検索サービスで本法の正誤を検索して見つからなかった（2026年12月5日、枚方市立中央図書館。利用者の報告）。検索の画面・記録を資料として保存していないので、surveyedとしない。
+  status: active
+coverage:
+  state: unconfirmed

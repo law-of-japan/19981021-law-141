@@ -1,0 +1,18 @@
+schemaVersion: loj-glyphs/v1alpha1
+revision: gn4xvj4w
+notes:
+- id: g1
+  node: 19981021-law-141/main/paragraph/1
+  offset: 3
+  recorded: 祝
+  kind: ambiguous
+  candidates:
+  - 祝
+  - 祝
+  basis: unifiedDefault
+  evidence:
+  - source: src-kanpo-19981021
+    locator: 12頁
+  verification:
+    state: unverified
+    reason: 官報情報検索サービスの印刷のスキャンを参照。網点の印刷で細部の字体を確定できない。本文中のほかの「祝」も同じく統合漢字を置いた。
